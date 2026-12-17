@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noimageindex">
+<title>Thank you, Pastor Cindy</title>
+<meta name="claude:search" content="A celebration page of video messages for a children's pastor's retirement. Visitors watch a highlights video of selected moments first, then the full tribute, then browse a wall of 44 individual guestbook messages shown as tilted snapshot cards they can search by name. Bright marigold and plum colors, cut-out photos of Pastor Cindy laughing in the header and sitting on her stool in the footer, crayon doodles, taped snapshot cards, a surprise-me button that picks a random message, and a confetti pop when a video starts, like a party guestbook or memory wall.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--sun:#f7b923;--plum:light-dark(#2d1033,#1d0a21);--ink:light-dark(#2d1033,#fbeee0);--bg:light-dark(#fff8ec,#170819);--card:light-dark(#fff,#2a1430);--pink:#e8336d;--soft:light-dark(#6b4a6f,#cdb5cf)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+.band{padding-block:clamp(32px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2{font-family:Shrikhand,Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,4.6vw,56px);color:#2d1033}
+h2{font-size:clamp(32px,4.4vw,52px)}
+a{color:inherit}
+/* hero */
+.hero{background:var(--sun);color:#2d1033;position:relative;overflow:hidden}
+.hero{padding-block:clamp(20px,3vw,36px) calc(clamp(20px,3vw,36px) + 28px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:center}
+.hero p{font-size:17px;max-width:34em;margin:10px 0 16px}
+.hero .go{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 20px;border-radius:999px;background:#2d1033;color:#fff;text-decoration:none;font-weight:800}
+.hero .go:hover{background:var(--pink)}
+.stage{position:relative;align-self:stretch;min-height:clamp(360px,40vw,540px)}
+.wall{position:absolute;inset:0 0 6% 0}
+.wall img{position:absolute;width:44%;border:6px solid #fff;border-bottom-width:20px;box-shadow:0 8px 18px rgba(45,16,51,.25);aspect-ratio:4/3;object-fit:cover;background:#fff}
+.wall img:nth-child(1){left:-2%;top:4%;--r:-8deg}
+.wall img:nth-child(2){right:-2%;top:0;--r:7deg}
+.wall img:nth-child(3){left:2%;top:46%;--r:5deg}
+.wall img:nth-child(4){right:0;top:42%;--r:-6deg}
+.wall img{transform:rotate(var(--r))}
+.wall img:hover{transform:rotate(0) scale(1.06);z-index:3}
+.cindy{position:absolute;z-index:2;left:50%;translate:-50% 0;bottom:calc(-1*clamp(20px,3vw,36px) - 28px);height:calc(100% + clamp(20px,3vw,36px) + 28px);width:auto;max-width:none;filter:drop-shadow(0 6px 16px rgba(45,16,51,.25));animation:peek .9s .2s cubic-bezier(.2,.8,.3,1) both}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.stage{min-height:0;height:216px;width:100px;justify-self:end;margin-top:-104px}.wall{display:none}}
+@keyframes peek{from{transform:translateY(60%)}to{transform:none}}
+.ft{display:flex;align-items:flex-end;justify-content:center;gap:clamp(20px,4vw,56px);max-width:960px;margin:0 auto;text-align:left}
+.ft .txt{padding-bottom:clamp(32px,5vw,72px);max-width:30em}
+.ft .txt p{margin-left:0}
+footer.band{padding-bottom:0}
+.sit{position:relative;flex:none}
+.sit img{display:block;height:clamp(280px,34vw,400px);width:auto}
+.sit svg{position:absolute;width:26px;animation:floaty 3.2s ease-in-out infinite}
+.sit svg:nth-of-type(1){top:2%;right:-18%}.sit svg:nth-of-type(2){top:14%;left:-22%;width:20px;animation-delay:-1.2s}.sit svg:nth-of-type(3){top:-6%;left:18%;width:16px;animation-delay:-2.1s}
+@keyframes floaty{50%{transform:translateY(-10px) rotate(8deg)}}
+@media(max-width:640px){.ft{flex-direction:column;align-items:center;text-align:center}.ft .txt{order:-1;padding-bottom:12px}.ft .txt p{margin-left:auto}.sit img{height:280px}}
+.rain{position:fixed;top:-20px;z-index:50;pointer-events:none;width:9px;height:14px;border-radius:2px;animation:fall var(--t) var(--d) cubic-bezier(.25,.4,.5,1) forwards;opacity:0}
+@keyframes fall{0%{opacity:1;transform:translate(0,0) rotate(0)}85%{opacity:1}100%{opacity:0;transform:translate(var(--x),105vh) rotate(var(--r))}}
+@media(prefers-reduced-motion:reduce){.cindy,.sit svg{animation:none}}
+/* featured */
+.feat{background:var(--plum);color:#fbeee0;padding-top:clamp(24px,3vw,44px)}
+.feat .wrap{display:grid;gap:clamp(36px,5vw,64px)}
+.vid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:center}
+.vid:nth-child(even) .screen{order:2}
+.tag{display:inline-block;background:var(--sun);color:#2d1033;font-weight:800;border-radius:999px;padding:4px 14px;font-size:15px;margin-bottom:14px}
+.vid h2{color:#fff}
+.vid p{color:#e6d3e8;margin:14px 0 0;max-width:32em}
+.len{font-weight:800;color:var(--sun)}
+@media(max-width:760px){.vid{grid-template-columns:minmax(0,1fr)}.vid:nth-child(even) .screen{order:0}}
+.screen{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#000;box-shadow:0 0 0 6px var(--sun)}
+.screen img{width:100%;height:100%;object-fit:cover}
+.screen iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+button.ph{border:0;cursor:pointer;font:inherit;width:100%}
+.screen .ph{position:absolute;inset:0;display:flex;align-items:flex-end;align-content:flex-end;justify-content:flex-start;gap:10px;background:linear-gradient(to top,rgba(29,10,33,.75),rgba(29,10,33,0) 38%);color:#fff;text-align:left;text-decoration:none;font-weight:800;padding:clamp(10px,1.6vw,16px)}
+.play{flex:none;width:clamp(48px,6vw,64px);aspect-ratio:1;border-radius:50%;background:var(--pink);display:grid;place-items:center;box-shadow:0 4px 0 rgba(0,0,0,.25)}
+.play svg{width:42%;margin-left:8%}
+.ph:hover .play{background:var(--sun)}.ph:hover .play path{fill:#2d1033}
+.soon{font-size:14px;letter-spacing:0;margin-bottom:calc((clamp(48px,6vw,64px) - 26px)/2);background:rgba(0,0,0,.45);padding:3px 10px;border-radius:999px}
+/* guestbook */
+.book .top{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:end;justify-content:space-between;margin-bottom:28px}
+.book .top p{margin:10px 0 0;color:var(--soft);max-width:36em}
+label{font-weight:700;display:block;font-size:15px;margin-bottom:6px}
+input{font:inherit;font-size:16px;min-height:48px;width:min(320px,100%);padding:0 16px;border-radius:999px;border:2px solid var(--ink);background:var(--card);color:var(--ink)}
+input:focus-visible,a:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:28px 22px}
+.card{background:var(--card);padding:10px 10px 16px;border-radius:6px;box-shadow:0 2px 0 rgba(45,16,51,.12),0 10px 24px rgba(45,16,51,.10);transform:rotate(var(--r));transition:transform .2s}
+.card:hover{transform:rotate(0) translateY(-4px)}
+.card .screen{border-radius:4px;box-shadow:none}
+.card .play{width:40px}.card .ph{padding:8px}.card .soon{font-size:12.5px;margin-bottom:8px}
+.card h3{margin:12px 4px 2px;font-size:20px;line-height:1.2;display:flex;justify-content:space-between;gap:10px}
+.card h3 span{font-size:15px;color:var(--pink);font-weight:800;flex:none}
+.card q{display:block;margin:4px 4px 0;color:var(--soft);font-size:15px;line-height:1.45}
+.card .no{font-size:13px;color:var(--soft);margin:8px 4px 0}
+.empty{display:none;padding:30px 0;font-weight:700}
+footer{background:var(--sun);color:#2d1033;text-align:center}
+footer h2{color:#2d1033}
+footer p{margin:10px auto 0;max-width:36em}
+.wave{display:block;position:relative;z-index:3;width:100%;height:31px;margin:-28px 0 -3px}
+.wave path{fill:var(--plum)}
+.card{position:relative}
+.card::before{content:"";position:absolute;top:-10px;left:50%;width:78px;height:22px;margin-left:-39px;background:rgba(247,185,35,.8);transform:rotate(-4deg);z-index:2}
+.card:nth-child(3n+2)::before{background:rgba(232,51,109,.65);transform:rotate(3deg)}
+.card:nth-child(3n)::before{background:rgba(63,167,224,.65);transform:rotate(-2deg)}
+.card:hover{transform:rotate(0) translateY(-4px) scale(1.02)}
+.pop{position:fixed;width:9px;height:14px;pointer-events:none;z-index:50;border-radius:2px;animation:pop 1s ease-out forwards}
+@keyframes pop{to{transform:translate(var(--x),var(--y)) rotate(var(--r));opacity:0}}
+h1 .sq{position:relative;display:inline-block}
+h1 .sq svg{position:absolute;left:-2%;bottom:-.16em;width:104%;height:.3em;overflow:visible}
+h1 .sq path{fill:none;stroke:#e8336d;stroke-width:5;stroke-linecap:round;stroke-dasharray:420;stroke-dashoffset:420;animation:draw 1.1s .3s ease-out forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.wall img{cursor:pointer;transition:transform .25s}
+h2 .doo{display:inline-block;width:.8em;height:.8em;margin-left:.25em;vertical-align:-.05em}
+.stats{display:flex;flex-wrap:wrap;gap:10px 26px;margin:14px 0 0}
+.stats p{margin:0}
+.stats b{font:400 clamp(28px,3.4vw,40px)/1 Shrikhand,Georgia,serif;color:var(--pink);display:block}
+.stats span{font-size:15px;color:var(--soft)}
+.tools{display:flex;flex-wrap:wrap;gap:12px;align-items:end}
+#surprise{font:inherit;font-weight:800;min-height:48px;padding:0 22px;border-radius:999px;border:0;background:var(--pink);color:#fff;cursor:pointer;box-shadow:0 4px 0 #9e1c48}
+#surprise:hover{transform:translateY(-2px)}#surprise:active{transform:translateY(2px);box-shadow:0 1px 0 #9e1c48}
+#surprise:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.card.hi{animation:wig .7s ease-in-out 2;box-shadow:0 0 0 5px var(--sun),0 10px 24px rgba(45,16,51,.2)}
+@keyframes wig{25%{transform:rotate(-4deg) scale(1.04)}75%{transform:rotate(4deg) scale(1.04)}}
+@media(prefers-reduced-motion:reduce){.card,.card:hover{transition:none}</style>
+</head>
+<body>
+<header class="band hero">
+<div class="wrap">
+<div>
+<h1>Thank you, <span class="sq">Pastor Cindy<svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 12C40 4 70 16 110 9S180 3 215 11 270 15 297 6"/></svg></span></h1>
+<p>Forty-plus years of children's ministry, a whole church family of grateful hearts. Here are their messages to celebrate your retirement: highlights from the night, the full tribute, and every individual message from the video guestbook.</p>
+<a class="go" href="#watch">Start with the highlights</a>
+</div>
+<div class="stage"><div class="wall" id="wall" aria-hidden="true"></div><img class="cindy" src="img/cindy-hero.webp" alt="Pastor Cindy, laughing" width="440" height="950"></div>
+</div>
+</header>
+<svg class="wave" viewBox="0 0 1200 31" preserveAspectRatio="none" aria-hidden="true"><path d="M1200 10C1100 30 1000 30 900 12S700 -6 600 12 400 30 300 12 100 -6 0 12V31H1200Z"/></svg>
+
+<section class="band feat" id="watch">
+<div class="wrap" id="feat"></div>
+</section>
+
+<section class="band book" id="messages">
+<div class="wrap">
+<div class="top">
+<div>
+<h2>The video guestbook<svg class="doo" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C5 15 2 11.5 2 8a5 5 0 0 1 10-1 5 5 0 0 1 10 1c0 3.5-3 7-10 13z" fill="#e8336d" stroke="#2d1033" stroke-width="1.5" stroke-linejoin="round" transform="rotate(-10 12 12)"/></svg></h2>
+<p>Every message from the night, from friends, families, kids and coworkers. Find yours by name, or let us pick one for you.</p>
+<div class="stats" id="stats"></div>
+</div>
+<div class="tools"><div><label for="q">Find a message</label><input id="q" type="search" placeholder="Search by name" autocomplete="off"></div><button id="surprise" type="button">Surprise me</button></div>
+</div>
+<div class="grid" id="grid"></div>
+<p class="empty" id="empty">No one by that name yet. Try another spelling.</p>
+</div>
+</section>
+
+<footer class="band">
+<div class="ft">
+<div class="sit"><img src="img/cindy-stool.webp" alt="Pastor Cindy sitting on a stool, smiling" width="300" height="971" loading="lazy"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C5 15 2 11.5 2 8a5 5 0 0 1 10-1 5 5 0 0 1 10 1c0 3.5-3 7-10 13z" fill="#e8336d" stroke="#2d1033" stroke-width="1.5" stroke-linejoin="round"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C5 15 2 11.5 2 8a5 5 0 0 1 10-1 5 5 0 0 1 10 1c0 3.5-3 7-10 13z" fill="#e8336d" stroke="#2d1033" stroke-width="1.5" stroke-linejoin="round"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C5 15 2 11.5 2 8a5 5 0 0 1 10-1 5 5 0 0 1 10 1c0 3.5-3 7-10 13z" fill="#e8336d" stroke="#2d1033" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
+<div class="txt">
+<h2>We love you, Pastor Cindy</h2>
+<p>Thank you for every Sunday, every camp, every Christmas play and every prayer.</p>
+</div>
+</div>
+</footer>
+
+<script>
+{
+// Paste each YouTube video ID (the part after watch?v= or youtu.be/) into yt when it is posted.
+// EMBED: false links each video out to YouTube; set true if this page is hosted somewhere that allows YouTube embeds.
+const EMBED=true;
+const FEATURED=[
+ {tag:"Watch this first",title:"Highlights from the night",sec:966,img:"img/hl.jpg",yt:"mH2El_mTyJI",text:"A selection of moments from the evening's guestbook. Not everyone is in it, but every message is in the guestbook below."},
+ {tag:"The whole thing",title:"The full tribute",sec:3174,img:"img/s07.jpg",yt:"YUPMy_yzOck",text:"Every message, back to back, just as it was recorded on the night."}
+];
+const SHARES=[
+{
+"n": 1,
+"name": "Cheryl",
+"sec": 38,
+"quote": "Alright, Cindy, what an honor it is just to say happy retirement. I love…",
+"yt": "tjLjzqbBUr0"
+},
+{
+"n": 2,
+"name": "Caroline",
+"sec": 27,
+"quote": "Pastor Sydney, there are not enough words to go around to tell you what…",
+"yt": "q4_GdOQ9zQc"
+},
+{
+"n": 3,
+"name": "Melissa and Patrick",
+"sec": 18,
+"quote": "Hey, Pastor Cindy, thank you for all your years of service. We are so…",
+"yt": "n2ytgEpN0fY"
+},
+{
+"n": 4,
+"name": "Valentine Family",
+"sec": 30,
+"quote": "We love you guys so much. We're so thankful for all that you've done…",
+"yt": "EKi3C3rUarg"
+},
+{
+"n": 5,
+"name": "Lawson Family",
+"sec": 46,
+"quote": "Okay, Pastor Cindy, Darryl, we love you guys so much. We were thinking back…",
+"yt": "dIHE2r6HoqA"
+},
+{
+"n": 6,
+"name": "Victoria",
+"sec": 29,
+"quote": "Hi, Cindy, it's Victoria. I can't thank you enough for just what you've done…",
+"yt": "3vOdw9SWlxU"
+},
+{
+"n": 7,
+"name": "Rivera Family",
+"sec": 34,
+"quote": "Hey, Miss Cindy, we are so thankful for you and so thankful for the…",
+"yt": "TlxMt16EVnI"
+},
+{
+"n": 8,
+"name": "Shannon",
+"sec": 96,
+"quote": "Hey, Cindy, my friend, my incredible, beautiful friend who has blossomed my child in…",
+"yt": "9NYZ3-YcwJw"
+},
+{
+"n": 9,
+"name": "Debra",
+"sec": 140,
+"quote": "You have been a pillar for me spiritually, for my child, Taylen. He got…",
+"yt": ""
+},
+{
+"n": 10,
+"name": "Jane Lee",
+"sec": 52,
+"quote": "Cindy and Darrell. My name is Jane Lee and I want to thank you…",
+"yt": ""
+},
+{
+"n": 11,
+"name": "You are my legacy",
+"sec": 110,
+"quote": "Okay. Hey, Miss Cindy, you are a legacy. I'm gonna get emotional saying this…",
+"yt": ""
+},
+{
+"n": 12,
+"name": "Bethany",
+"sec": 62,
+"quote": "Hey there, Cindy and Daryl. So my husband sent me up here to do…",
+"yt": ""
+},
+{
+"n": 13,
+"name": "Sisters - Reach and Preach",
+"sec": 65,
+"quote": "Pastor Cindy, thank you for teaching us more and more. Reach! And thank you…",
+"yt": ""
+},
+{
+"n": 14,
+"name": "Judy",
+"sec": 39,
+"quote": "Hey, Cindy, it's Judy. I am just so excited to celebrate you and your…",
+"yt": ""
+},
+{
+"n": 15,
+"name": "Erin",
+"sec": 37,
+"quote": "Pastor Cindy, I can't tell you how much you've mean to me. You have…",
+"yt": ""
+},
+{
+"n": 16,
+"name": "Damien",
+"sec": 53,
+"quote": "Hey, Miss Cindy, Damien here. Just wanna say, man, congratulations. I have a story…",
+"yt": ""
+},
+{
+"n": 17,
+"name": "friends",
+"sec": 86,
+"quote": "Hi, Miss Cindy, thank you for your service, and we hope to see you…",
+"yt": ""
+},
+{
+"n": 18,
+"name": "Velez Family",
+"sec": 9,
+"quote": "Love you, Missy. I will miss you, thank you for everything that you have…",
+"yt": ""
+},
+{
+"n": 19,
+"name": "Brandi",
+"sec": 32,
+"quote": "Pastor Cindy, I wanna say thank you so much for all that you've done…",
+"yt": ""
+},
+{
+"n": 20,
+"name": "Nisi",
+"sec": 118,
+"quote": "Pastor Cindy. I don't know exactly what to say, but I wanna thank you…",
+"yt": ""
+},
+{
+"n": 21,
+"name": "Pastor Arvil",
+"sec": 89,
+"quote": "Hey, Cindy. You know, it's been five and a half years since we first…",
+"yt": ""
+},
+{
+"n": 22,
+"name": "Paula",
+"sec": 15,
+"quote": "Pastor Cindy's so good to serve and volunteer with you. I love you so…",
+"yt": ""
+},
+{
+"n": 23,
+"name": "Julie",
+"sec": 63,
+"quote": "right, it says do a good memory. So the good memory is when we…",
+"yt": ""
+},
+{
+"n": 24,
+"name": "Marc and Donita",
+"sec": 96,
+"quote": "Hello, Cindy, we just wanna say congratulations. You are a legend. We have so…",
+"yt": ""
+},
+{
+"n": 25,
+"name": "Kimberly",
+"sec": 105,
+"quote": "So Pastor Cindy, for over 40 years, you've carried the word of God with…",
+"yt": ""
+},
+{
+"n": 26,
+"name": "Shaped my childhood",
+"sec": 37,
+"quote": "Pastor Cindy, I am so proud of you and so happy for you. I…",
+"yt": ""
+},
+{
+"n": 27,
+"name": "Scott",
+"sec": 51,
+"quote": "Hello Miss Cindy. You've had four, all four of my children come through your…",
+"yt": ""
+},
+{
+"n": 28,
+"name": "Annaka",
+"sec": 66,
+"quote": "Pastor Cindy, I just wanna give you a big thank you and a big…",
+"yt": ""
+},
+{
+"n": 29,
+"name": "Caleb",
+"sec": 59,
+"quote": "Happy retirement, Pastor Cindy. I know I was in your ministry for four years…",
+"yt": ""
+},
+{
+"n": 30,
+"name": "Cliff and Jaime Hitt",
+"sec": 141,
+"quote": "Hi, Pastor Cindy, happy retirement. We're really excited for the next phase of ministry…",
+"yt": ""
+},
+{
+"n": 31,
+"name": "Savannah",
+"sec": 57,
+"quote": "Hey Pastor Cindy, I just wanna say, you know how much I love you…",
+"yt": ""
+},
+{
+"n": 32,
+"name": "Collins Family",
+"sec": 23,
+"quote": "All right, hey, Pastor Cindy, we just wanna say thank you from the Collins…",
+"yt": ""
+},
+{
+"n": 33,
+"name": "Gabrielle",
+"sec": 80,
+"quote": "Cindy, Daryl, I can't, it's so hard to think of just one favorite memory…",
+"yt": ""
+},
+{
+"n": 34,
+"name": "Mary",
+"sec": 17,
+"quote": "Hi Miss Cindy, I just wanna thank you for that one fall retreat where…",
+"yt": ""
+},
+{
+"n": 35,
+"name": "Lindsey & William",
+"sec": 57,
+"quote": "Cindy. I just want to congratulate you on just taking the stuff that happened…",
+"yt": ""
+},
+{
+"n": 36,
+"name": "Taelynn",
+"sec": 141,
+"quote": "Hey Miss Cindy, it's Taelynn. I'll try my best, you know, I have a…",
+"yt": ""
+},
+{
+"n": 37,
+"name": "Ethan",
+"sec": 123,
+"quote": "Hey, Cindy, you know me, Ethan, man. I'm just, I'm so glad that you're…",
+"yt": ""
+},
+{
+"n": 38,
+"name": "Family - Speechless",
+"sec": 248,
+"quote": "Hi, Cindy. We don't really even know what to say. We're kind of speechless…",
+"yt": ""
+},
+{
+"n": 39,
+"name": "Mom and daughter - Summer camp",
+"sec": 96,
+"quote": "Pastor Cindy, thank you so much for everything that you've done not only for…",
+"yt": ""
+},
+{
+"n": 40,
+"name": "Joseph Family - Big God story",
+"sec": 190,
+"quote": "Pastor Cindy, we love you. I was just reflecting tonight on something that's really…",
+"yt": ""
+},
+{
+"n": 41,
+"name": "Heather",
+"sec": 37,
+"quote": "Pastor Cindy, you're more than my friend, you're more than my boss, you're more…",
+"yt": ""
+},
+{
+"n": 42,
+"name": "Brooks",
+"sec": 56,
+"quote": "Hey, Pastor Cindy, Mr. Darryl, just wanted to say thank you guys for all…",
+"yt": ""
+},
+{
+"n": 43,
+"name": "Jessica & Jennifer",
+"sec": 61,
+"quote": "Pastor Cindy and Darryl, we love you so much and we are gonna be…",
+"yt": ""
+},
+{
+"n": 44,
+"name": "Pastor Chuck",
+"sec": 64,
+"quote": "Pastor Cindy and Darrell, peanut butter and jelly, if there's ever been a perfect…",
+"yt": ""
+}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const dur=s=>s>=3600?`${Math.floor(s/3600)}:${String(Math.floor(s%3600/60)).padStart(2,'0')}:${String(s%60).padStart(2,'0')}`:`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;
+const tri='<svg viewBox="0 0 24 24"><path d="M5 3l16 9-16 9z" fill="#fff"/></svg>';
+const screen=(v,label)=>{
+ const img=`<img src="${esc(v.img)}" alt="" loading="lazy">`;
+ if(v.yt&&EMBED) return `<div class="screen">${img}<button class="ph" type="button" data-yt="${esc(v.yt)}" data-t="${esc(label)}" aria-label="Play ${esc(label)}"><span class="play">${tri}</span></button></div>`;
+ if(v.yt) return `<div class="screen">${img}<a class="ph" href="https://youtu.be/${esc(v.yt)}" target="_blank" rel="noopener" aria-label="Watch ${esc(label)} on YouTube"><span class="play">${tri}</span><span class="soon">Watch on YouTube</span></a></div>`;
+ return `<div class="screen">${img}<div class="ph"><span class="play">${tri}</span><span class="soon">Video coming soon</span></div></div>`;
+};
+const nice=s=>s.charAt(0).toUpperCase()+s.slice(1);
+SHARES.forEach(s=>{s.img=`img/s${String(s.n).padStart(2,'0')}.jpg`;s.name=nice(s.name)});
+document.getElementById('wall').innerHTML=[[13,'img/k13.jpg'],[17,'img/k17.jpg'],[1],[15,'img/k15.jpg']].map(([n,src])=>`<img src="${src||`img/s${String(n).padStart(2,'0')}.jpg`}" alt="" data-n="${n}">`).join('');
+document.getElementById('feat').innerHTML=FEATURED.map(v=>`<article class="vid">${screen(v,v.title)}<div><span class="tag">${esc(v.tag)}</span><h2>${esc(v.title)}</h2><p>${esc(v.text)} <span class="len">${dur(v.sec)}</span></p></div></article>`).join('');
+const cols=['#e8336d','#f7b923','#3fa7e0','#fff','#2d1033'];
+const mins=Math.round(SHARES.reduce((a,s)=>a+s.sec,0)/60);
+document.getElementById('stats').innerHTML=`<p><b>${SHARES.length}</b><span>messages</span></p><p><b>${mins}</b><span>minutes of love</span></p><p><b>40+</b><span>years of ministry</span></p>`;
+const burst=(x,y)=>{if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;for(let i=0;i<26;i++){const c=document.createElement('span');c.className='pop';const a=Math.random()*Math.PI*2,d=60+Math.random()*110;c.style.cssText=`left:${x}px;top:${y}px;background:${cols[i%5]};--x:${Math.cos(a)*d}px;--y:${Math.sin(a)*d+40}px;--r:${Math.random()*720-360}deg`;document.body.append(c);setTimeout(()=>c.remove(),1100)}};
+const tilt=[-1.6,1.2,-.6,1.8,-1.1,.7];
+document.getElementById('grid').innerHTML=SHARES.map((s,i)=>`<article class="card" id="m${s.n}" style="--r:${tilt[i%6]}deg" data-k="${esc(s.name.toLowerCase())}">${screen(s,s.name)}<h3>${esc(s.name)}<span>${dur(s.sec)}</span></h3><q>${esc(s.quote)}</q><p class="no">Message ${s.n} of ${SHARES.length}</p></article>`).join('');
+const q=document.getElementById('q'),cards=[...document.querySelectorAll('.card')],empty=document.getElementById('empty');
+document.addEventListener('click',e=>{if(e.target.closest('.ph'))burst(e.clientX,e.clientY)});
+const rain=()=>{if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;const n=innerWidth<640?70:140;for(let i=0;i<n;i++){const c=document.createElement('span');c.className='rain';const t=2.2+Math.random()*1.6,d=Math.random()*1.2;c.style.cssText=`left:${Math.random()*100}vw;background:${cols[i%5]};--x:${Math.random()*160-80}px;--r:${Math.random()*1080-540}deg;--t:${t}s;--d:${d}s;${i%3?'':'border-radius:50%;width:10px;height:10px;'}`;document.body.append(c);setTimeout(()=>c.remove(),(t+d)*1000+100)}};
+setTimeout(rain,700);
+const show=n=>{const c=document.getElementById('m'+n);if(!c)return;q.value='';cards.forEach(x=>x.hidden=false);empty.style.display='none';c.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'});c.classList.remove('hi');void c.offsetWidth;c.classList.add('hi');setTimeout(()=>{const r=c.getBoundingClientRect();burst(r.left+r.width/2,r.top+r.height/3)},650)};
+document.getElementById('wall').addEventListener('click',e=>{const i=e.target.closest('img[data-n]');if(i)show(i.dataset.n)});
+document.getElementById('surprise').addEventListener('click',()=>show(SHARES[Math.floor(Math.random()*SHARES.length)].n));
+document.addEventListener('click',e=>{const b=e.target.closest('button.ph[data-yt]');if(!b)return;const id=b.dataset.yt;if(!/^[\w-]{11}$/.test(id))return;const f=document.createElement('iframe');f.src=`https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`;f.title=b.dataset.t;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;b.parentElement.replaceChildren(f)});
+q.addEventListener('input',()=>{const t=q.value.trim().toLowerCase();let n=0;cards.forEach(c=>{const on=!t||c.dataset.k.includes(t);c.hidden=!on;n+=on});empty.style.display=n?'none':'block'});
+}
+</script>
+</body>
+</html>
